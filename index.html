@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TSUTSUMU | 採用サイト</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@600&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Zen+Antique&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  
+  <!-- ===== HEADER / NAV ===== -->
+  <header class="header fix-header" id="header">
+    <div class="header-container">
+      <div class="header-container-inner">
+
+        <!-- ロゴ -->
+        <a href="/" class="header-container-inner-logo">
+          <img class="only-pc" src="images/TSUTSUMU_logo.png" alt="TSUTSUMU" width="305" height="36">
+          <img class="only-sp" src="images/TSUTSUMU_logo.png" alt="TSUTSUMU" width="76" height="9">
+        </a>
+
+        <!-- ナビ（PC・SP共通） -->
+        <nav class="header-nav" id="nav">
+          <a class="header-nav-item" href="#about">
+            <p class="header-nav-item--en">ABOUT US</p>
+            <p class="header-nav-item--ja">私たちについて</p>
+          </a>
+          <a class="header-nav-item" href="#service">
+            <p class="header-nav-item--en">SERVICE</p>
+            <p class="header-nav-item--ja">業務内容</p>
+          </a>
+
+          <a class="header-nav-item" href="#member">
+            <p class="header-nav-item--en">MEMBER</p>
+            <p class="header-nav-item--ja">先輩社員紹介</p>
+          </a>
+          <a class="header-nav-item" href="#benefit">
+            <p class="header-nav-item--en">BENEFIT</p>
+            <p class="header-nav-item--ja">福利厚生</p>
+          </a>
+          <a class="header-nav-item" href="#recruitment">
+            <p class="header-nav-item--en">RECRUITMENT</p>
+            <p class="header-nav-item--ja">採用</p>
+          </a>
+        </nav>
+
+        <!-- CVボタン（PC） -->
+        <div class="header-cv-buttons only-pc">
+          <a href="entry.html" class="header-cv-button header-cv-button--entry">
+            <p class="header-cv-button-text">ENTRY</p>
+          </a>
+          <a href="contact.html" class="header-cv-button header-cv-button--contact">
+            <p class="header-cv-button-text">CONTACT</p>
+          </a>
+        </div>
+
+        <!-- ハンバーガー（SP） -->
+        <button class="header-hamburger only-sp" id="hamburger" aria-label="メニューを開く" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+   <body>
+      <!-- ===== HERO ===== -->
+      <section class="hero">
+        <div class="hero__bg">
+          <img src="images/fv.png" alt="家族の笑顔" class="hero__img" />
+          <img src="images/FV_bg.png" alt="波線" class="overlay-image">
+        </div>
+        <div class="hero__content">
+          <p class="hero__catch">世界を<br />優しさで<br />つつむ</p>
+          <div class="hero__btns">
+            <a href="entry.html" class="btn btn--primary">ENTRY</a>
+            <a href="contact.html" class="btn btn--outline">CONTACT</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== ABOUT US ===== -->
+        <section class="about" id="about">
+          <div class="section-inner">
+            <h2 class="section-title">ABOUT US</h2>
+            <div class="about__grid">
+              <div class="about__text">
+                <p>TSUTSUMUでは、あかちゃんがやさしさにつつまれて安心できるような<br>
+                暮らしのための商品開発に取り組んできました。<br>
+              また、これからはあかちゃんだけでなくママやパパ、<br>
+              おじいちゃんおばあちゃんまで<br>
+              家族みんながやさしく幸せに暮らせるような世界を<br>
+              創り出していくことがわたしたちの使命だと考えています。<br>
+              もっともっとやさしさでつつまれる世界を目指して。</p>
+                <a href="#" class="btn btn--text">ミッション・バリューを見る <img src="images/chevron_right.png" alt="→" /> </a>
+              </div>
+              <div class="about__img">
+                <img src="images/aboutus.png" alt="おじいちゃんと子供たち" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+
+      <!-- ===== SERVICE ===== -->
+        <section class="service" id="service">
+          <div class="service_wrapper">
+          <img src="images/service_bg.png" alt="波線" class="service_bg_image" />
+        
+              <div class="section-inner">
+                <h2 class="section-title">SERVICE</h2>
+                <div class="section-desc-wrap">
+                <p class="section-desc">TSUTSUMUではあかちゃんだけでなく、家族みんなが幸せになることを目指した事業を展開しています。</p>
+                </div>
+
+                <div class="service__list">
+
+                  <!-- 01：画像左 -->
+                  <a class="service__item" href="service.html">
+                    <div class="service__img-wrap">
+                      <img src="images/service_01.png" alt="ベビー用品" />
+                    </div>
+                    <div class="service__body">
+                      <div class="service__heading">
+                        <span class="service__num">01</span>
+                        <h3>ベビー用品<br />開発事業</h3>
+                      </div>
+                      <p>普段使用する衣類や消耗品を始め、知育玩具など、あかちゃんの安心安全な成長をサポートする商品の開発に取り組んでいます。</p>
+                      <div class="service__btn-wrap">
+                        <img src="images/orange_buttun.png" alt="もっと見る" />
+                      </div>
+                    </div>
+                  </a>
+
+                  <!-- 02：画像右 -->
+                  <a class="service__item service__item--reverse" href="service.html">
+                    <div class="service__body">
+                      <div class="service__heading">
+                        <span class="service__num">02</span>
+                        <h3>フォトブック事業</h3>
+                      </div>
+                      <p>大切な家族の記録をアプリとの連携で簡単に整理、共有できるフォトブックのサービス開発に取り組んでいます。</p>
+                      <div class="service__btn-wrap">
+                        <img src="images/orange_buttun.png" alt="もっと見る" />
+                      </div>
+                    </div>
+                    <div class="service__img-wrap">
+                      <img src="images/service_02.png" alt="フォトブック" />
+                    </div>
+                  </a>
+
+                  <!-- 03：画像左 -->
+                  <a class="service__item" href="service.html">
+                    <div class="service__img-wrap">
+                      <img src="images/service_03.png" alt="コミュニティ" />
+                    </div>
+                    <div class="service__body">
+                      <div class="service__heading">
+                        <span class="service__num">03</span>
+                        <h3>コミュニティ事業</h3>
+                      </div>
+                      <p>ママ同士の繋がりをつくり、育児の悩みや疑問を解消することのできるコミュニティーサービスの開発に取り組んでいます。</p>
+                      <div class="service__btn-wrap">
+                        <img src="images/orange_buttun.png" alt="もっと見る" />
+                      </div>
+                    </div>
+                  </a>
+
+                </div>
+
+                <div class="section-cta">
+                  <a href="#" class="btn btn--more">事業内容 <img src="images/chevron_right.png" alt="→" /></a>
+                </div>
+              </div>
+          </div>  
+        </section>
+
+      <!-- ===== MEMBER ===== -->
+      <section class="member" id="member">
+          <div class="section-inner">
+            <h2 class="section-title">MEMBER</h2>
+            <div class="section-desc-wrap">
+            <p class="section-desc">TSUTSUMUではそれぞれの得意に合わせて活躍できる場が様々あります。各領域でそれぞれの個性<br>を活かし活躍するメンバーの紹介です。</p>
+            </div>
+
+            <div class="member__grid">
+              <div class="member__card">
+                <img src="images/member_ooi.png" alt="男性" class="member__photo"  />
+                <div class="member__info">
+                <img src="images/desc_ooi_yukio.png" alt="コミュニティ事業部" class="member__desc"/>
+                </div>
+              </div>
+              <div class="member__card">
+                <img src="images/member_endo.png" alt="女性" class="member__photo" />
+                <div class="member__info">
+                  <img src="images/desc_endo.png" alt="広報" class="member__desc"/>
+                </div>
+              </div>
+              <div class="member__card">
+                <img src="images/member_nakano.png" alt="女性" class="member__photo" />
+                <div class="member__info">
+                  <img src="images/desc_nakano.png" alt="フォトブック事業部" class="member__desc"/>
+                </div>
+              </div>
+              <div class="member__card">
+                <img src="images/member_hotta.png" alt="女性" class="member__photo" />
+                <div class="member__info">
+                  <img src="images/desc_hotta.png" alt="フォトブック事業部" class="member__desc"/>
+                </div>
+              </div>
+            </div>
+
+            <div class="section-cta">
+              <a href="#" class="btn btn--more">メンバー紹介 <img src="images/chevron_right.png" alt="→" /></a>
+            </div>
+          </div>
+      </section>
+
+        <!-- ===== BENEFIT ===== -->
+        <section class="benefit" id="benefit">
+          <div class="section-inner">
+            <h2 class="section-title">BENEFIT</h2>
+            <p class="benefit__subtitle">福利厚生</p>
+            <div class="section-desc-wrap">
+            <p class="section-desc">TSUTSUMUでは、多種多様な働きかたに合わせて個人がバリューを発揮できるような働き方のサポートを多数用意しております。</p>
+            </div>
+            <div class="benefit__highlights">
+              <div class="benefit__item">
+                <img src="images/benefit_flex.png" alt="フレックスタイム制" />
+                <p>フレックスタイム制</p>
+              </div>
+              <div class="benefit__item">
+                <img src="images/benefit_kids.png" alt="社内託児所" />
+                <p>社内託児所</p>
+              </div>
+              <div class="benefit__item">
+                <img src="images/benefit_remote.png" alt="フルリモート" />
+                <p>フルリモート</p>
+              </div>
+            </div>
+
+            <div class="benefit__icons">
+              <div class="benefit__icon-item">
+                <img src="images/icon_baby.png" alt="baby" />
+                <p>子育て支援</p>
+              </div>
+              <div class="benefit__icon-item">
+                <img src="images/icon_book.png" alt="book" />
+                <p>書籍購入支援</p>
+              </div>
+              <div class="benefit__icon-item">
+                <img src="images/icon_stethoscope.png" alt="stethoscope" />
+                <p>健康診断</p>
+              </div>
+              <div class="benefit__icon-item">
+                <img src="images/icon_coffee.png" alt="coffee" />
+                <p>ドリンク・軽食提供</p>
+              </div>
+            </div>
+
+            <div class="section-cta">
+              <a href="#" class="btn btn--more">働き方のサポート<img src="images/chevron_right.png" alt="→" /></a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== RECRUITMENT ===== -->
+        <section class="recruitment" id="recruitment">
+          <div class="section-inner">
+            <h2 class="section-title">RECRUITMENT</h2>
+            <div class="section-desc-wrap">
+            <p class="section-desc">
+              TSUTSUMUでは、様々な職種の人材を積極的に募集しております。TSUTSUMUが目指す世界に共感し、<br>
+              その実現を本気で一緒に目指せる方、自身のバリューを思う存分に発揮されたい方のご応募をお待ちして<br>おります。</p>
+            </div>
+
+            <div class="recruitment__grid">
+              <div class="recruitment__item">
+                <img src="images/recruitment_directer.png" alt="ディレクター" />
+                <p>ディレクター</p>
+              </div>
+              <div class="recruitment__item">
+                <img src="images/recruitment_enginear.png" alt="エンジニア" />
+                <p>エンジニア</p>
+              </div>
+              <div class="recruitment__item">
+                <img src="images/recruitment_uiux.png" alt="UIUXデザイナー" />
+                <p>UIUXデザイナー</p>
+              </div>
+              <div class="recruitment__item">
+                <img src="images/recruitment_marketer.png" alt="マーケター" />
+                <p>マーケター</p>
+              </div>
+              <div class="recruitment__item">
+                <img src="images/recruitment_support.png" alt="カスタマーサポート" />
+                <p>カスタマーサポート</p>
+              </div>
+              <div class="recruitment__item">
+                <img src="images/recruitment_corporate.png" alt="コーポレートスタッフ" />
+                <p>コーポレートスタッフ</p>
+              </div>
+
+            </div>
+
+            <div class="section-cta">
+              <a href="#" class="btn btn--more">募集要項について <img src="images/chevron_right.png" alt="→" /></a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===== QUESTION ===== -->
+      <section class="question" id="question">
+          <div class="question_wrapper">
+          <img src="images/question_bg.png" alt="波線" class="question_bg" />
+        
+            <div class="section-inner">
+              <h2 class="section-title">QUESTION</h2>
+              <div class="section-cta">
+                <a href="#" class="btn btn--more">よくあるご質問 <img src="images/chevron_right.png" alt="→" /></a>
+              </div>
+            </div>
+          </div>
+      </section>
+
+        <!-- ===== ENTRY ===== -->
+        <section class="entry" id="entry">
+          <div class="section-inner">
+            <h2 class="section-title entry__title">ENTRY</h2>
+            <div class="entry__text">
+              <p>やさしさで、誰かの毎日を支える仕事へ。<br>
+              TSUTSUMUは、あかちゃんだけでなく、家族みんなの暮らしに寄り添い、<br>
+              安心できる日常を届けています。<br>
+              これまでの経験を、 “誰かのために”活かしたい方へ。<br>
+              私たちと一緒に、やさしさを形にしませんか。</p>
+            </div>
+            <div class="entry__btns">
+              <a href="#" class="btn btn--primary">ENTRY</a>
+              <a href="#" class="btn btn--outline">CONTACT</a>
+            </div>
+          
+          </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+      <footer class="site-footer">
+        <div class="footer-main">
+          <div class="footer-main__inner">
+            <img src="images/TSUTSUMU_logo.png" alt="TSUTSUMU" class="footer-logo" />
+            <div class="footer-btns">
+              <a href="entry.html" class="footer-btn">ENTRY</a>
+              <a href="contact.html" class="footer-btn">CONTACT</a>
+            </div>
+          </div>
+          <nav class="footer-nav">
+            <span>|</span>
+            <a href="#company">会社情報</a>
+            <span>|</span>
+            <a href="#privacy">プライバシーポリシー</a>
+            <span>|</span>
+            <a href="#display">特定商取引法に基づく表示</a>
+            <span>|</span>
+          </nav>
+        </div>
+        <div class="footer-copy-wrap">
+          <p class="footer-copy">© 2025 TSUTSUMU INC.</p>
+        </div>
+      </footer>
+
+        <script src="js/main.js"></script>
+
+        <script>
+          const hamburger = document.getElementById('hamburger');
+          const nav = document.getElementById('nav');
+      
+          hamburger.addEventListener('click', () => {
+            const isOpen = hamburger.getAttribute('aria-expanded') === 'true';
+            hamburger.setAttribute('aria-expanded', String(!isOpen));
+            nav.classList.toggle('is-open');
+          });
+        </script>
+</body>
+</html>

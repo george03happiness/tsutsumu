@@ -1,0 +1,1144 @@
+/* ============================================================
+   TSUTSUMU - 採用サイト CSS
+   カラー: ピンク系ベージュ・ホワイト
+   フォント: Zen Antique (英) / Roboto (日)
+   ============================================================ */
+
+/* ---- CSS変数 ---- */
+:root {
+  --color-primary:   #F2695C;   /* entory（CTAボタン） */
+  --color-bg:        #ffffff;   /* white（背景） */
+  --color-bg-accent: #FFE8D4;   /* オレンジ（背景） */
+  --color-accent:    rgba(242,105,92,0.6);   /* アクセントピンク（マイページボタン） */
+  --color-text:      #4b4b4b;   /* メインテキスト */
+  --color-textborder:rgba(75,75,75,0.1);   /* テキストボーダー */
+  --font-en:         'Zen+Antique', serif;
+  --font-ja:         'Roboto', sans-serif;
+  --max-width:       1280px;
+  --transition:      0.3s ease;
+}
+
+/* ---- リセット ---- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-ja);
+  font-size: 16px;
+  line-height: auto;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+/* ---- 共通レイアウト ---- */
+.section-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 60px 0;
+}
+.section-title {
+  font-family: var(--font-en);
+  font-size: 80px;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--color-text);
+}
+.section-desc {
+  font-family: var(--font-ja);
+  text-align: center;
+  color: var(--color-text);
+  font-size: 16px;
+  margin-bottom: 60px;
+  line-height: 150%;
+  letter-spacing: 5%;
+}
+.section-cta {
+  text-align: center;
+  margin: 10px 20px 10px 20px;
+}
+
+/* ---- ボタン ---- */
+.btn {
+  display: inline-block;
+  padding: 10px 50px 10px 50px;
+  border-radius: 0px;
+  font-size: 40px;
+  font-family: var(--font-ja);
+  font-weight: 500;
+  -webkit-text-stroke: 1px rgba(75,75,75,0.1);
+  paint-order: stroke outside;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.25);
+  letter-spacing: 0;
+  transition: var(--transition);
+  cursor: pointer;
+  
+}
+.btn--primary {
+  background: var(--color-primary);
+  color: #f4f4f4;
+  padding: 14px 50px;
+  font-size: 18px;  /* 40px → 18px */
+}
+.btn--primary:hover { 
+  background: #F2AA6B;
+}
+
+.btn--outline {
+  background: var(--color-accent);
+  color: #f4f4f4;
+  padding: 14px 50px;
+  font-size: 18px;  /* 40px → 18px */
+}
+.btn--outline:hover {
+  background: #F2AA6B;
+}
+
+/* ---- もっとみるボタン ---- */
+.btn--more {
+  background: transparent;
+  color: var(--color-text);
+  border: 2px solid var(--color-primary);
+  padding: 10px 40px;
+  font-size: 30px;
+  border-radius: 30px;
+}
+.btn--more:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+/* ---- もっとみるボタン sp---- */
+.btn--sm {
+  font-size: 20px;
+  color: var(--color-text);
+  padding: 15px 40px;
+  display: inline-flex;
+  align-items: center;
+  letter-spacing: 32px;
+}
+.btn--sm:hover { opacity: 0.7; }
+.btn--shadow {
+  color: var(--color-primary);
+  font-size: 30px;
+  padding: 10px 40px 10px 40px;
+  display: inline-block;
+  margin-top: 30px;
+  border: 1px solid var(--color-primary);
+  -webkit-text-stroke: 1px rgba(75,75,75,0.6);
+  paint-order: stroke;
+  text-shadow: 1px 1px 1px rgba(75,75,75,0.1);
+  border-radius: 30px;
+}
+.btn--text:hover { opacity: 0.7; }
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+/* ===== HEADER ===== */
+.header {
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 1px solid #F2695C;
+}
+
+.fix-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+}
+
+.header-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 40px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+}
+
+.header-container-inner {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  gap: 50px;
+}
+
+/* ===== LOGO ===== */
+.header-container-inner-logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.header-container-inner-logo img {
+  display: block;
+}
+
+/* ===== NAV ===== */
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.header-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  color: #333;
+  white-space: nowrap;
+  transition: opacity 0.2s;
+}
+
+.header-nav-item:hover .header-nav-item--en,
+.header-nav-item:hover .header-nav-item--ja {
+  color: #F2695C;
+  transition: color 0.2s;
+}
+.header-nav-item--en {
+  font-family: Zen Antique;
+  font-size: 13px;
+  font-weight: normal;
+  letter-spacing: 0;
+  line-height: auto;
+}
+
+.header-nav-item--ja {
+  font-size: 10px;
+  font-weight: 300;
+  color: var(--color-text);
+  letter-spacing: 0;
+  line-height: 1.5;
+  margin-top: 3px;
+}
+
+/* ===== CV BUTTONS（PC） ===== */
+.header-cv-buttons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  margin-left: 24px;
+}
+
+.header-cv-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: opacity 0.2s;
+}
+
+.header-cv-button--entry:hover {
+  background-color: #d4675a;
+  transition: background-color 0.2s;
+}
+
+.header-cv-button--contact:hover {
+  background-color: #e8a09a;
+  transition: background-color 0.2s;
+}
+.header-cv-button--entry {
+  background-color: #E8796A;
+}
+
+.header-cv-button--contact {
+  background-color: #F2B9B2;
+}
+
+.header-cv-button-text {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #fff;
+  white-space: nowrap;
+}
+
+/* ===== HAMBURGER（SP） ===== */
+.header-hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-left: auto;
+}
+
+.header-hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .only-pc {
+    display: none !important;
+  }
+
+  .header-hamburger {
+    display: flex;
+  }
+
+  .header-nav {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    position: fixed;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 16px 24px;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .header-nav.is-open {
+    display: flex;
+  }
+
+  .header-nav-item {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 8px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f0f0f0;
+    width: 100%;
+  }
+
+  .header-nav-item--ja {
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 769px) {
+  .only-sp {
+    display: none !important;
+  }
+}
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero {
+  position: relative;
+  margin-top: 80px; /* ヘッダーの高さ */
+  height: calc( 100vh - 80px );  /* 画像の表示領域（100vhからヘッダーの高さ分減らす） */
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-bottom: 60px;
+}
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+  height: calc(100vh- 80px);
+  min-height: 600px;
+  padding-bottom: 0px;
+}
+
+.hero__img {
+  max-width: 100%;
+  height: 900px; /* 画像自体を1280✕900サイズに拡大する */
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero__container{
+background-image: url(../images/FV_bg.png);
+background-size: cover;
+position: relative;
+width: 100%;
+height: 900px;
+}
+
+.overlay-image{
+  position: absolute; /* hero__imgと重なるように */
+  top: 0;
+  object-fit: cover; /* hero__imgと同じサイズ感 */
+  object-position: center;
+  height: 900px;
+}
+/* SP */
+@media (max-width: 768px) {
+  .hero__img {
+    width: 100%;
+    height: 100%;
+  }
+}
+/* 画像がない場合のグラデーション背景 */
+.hero__bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(255,200,180,0.15) 0%,
+    rgba(255,160,140,0.3) 100%
+  );
+}
+.hero__content {
+  position: relative;
+  z-index: 1;
+  padding: 100 300px;
+  display: flex;
+  flex-direction: row;      /* ← columnからrowに変更 */
+  align-items: flex-end;    /* ← 下揃え */
+  justify-content: space-between; /* ← テキスト左・ボタン右 */
+  width: 100%;
+}
+.hero__catch {
+  font-family: 'Klee One', cursive; /* ← Shippori MinchoからKlee Oneに変更 */
+  font-size: 96px;
+  font-weight: bold;
+  line-height: 106.9%;
+  color: #F2AA6B;
+  text-shadow: 2px 2px 2px rgba(0,0,0,0.25);
+  -webkit-text-stroke:rgba(242,170,107,0.70),rgba(75,75,75,0.70)
+}
+
+.hero__btns {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+}
+
+/* ============================================================
+   ABOUT US
+   ============================================================ */
+.about .about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: flex-start;
+}
+.about_text h2{
+  font-size: 80px;
+  color: var(--color-text);
+}
+.about__text p {
+  font-size: 16px;
+  line-height: 300%;
+  letter-spacing: 0.05em;
+  color, var(--color-text);
+  width: 689px;
+  margin-bottom: 80px;
+}
+.btn--text {
+  color: #4b4b4b;
+  display: inline-flex;  /* ← inlineからinline-flexに変更 */
+  align-items: center;   /* ← 画像とテキストを縦中央揃え */
+  gap: 15px;              /* ← テキストと画像の間隔 */
+  border-radius: 30px;
+  border: 1.5px solid var(--color-primary); /* ← 追加 */
+  padding: 10px 24px;                        /* ← 追加 */
+}
+.about .btn--text {
+  padding: 10px 40px;
+  height: 55px;
+  box-sizing: border-box;
+  white-space: nowrap;
+  font-size: 30px;
+}
+.btn--text img {
+  width: 24px;   /* ← 矢印画像のサイズ調整 */
+  height: 24px;
+  display: inline; /* ← blockを解除 */
+}
+
+.about__img img {
+  border-radius: 15px;
+  object-fit: cover;
+  width: 466px;
+  height: 328px;
+  /* 画像プレースホルダー */
+  background: rgba(75,75,75,0.1); ;
+}
+
+/* ============================================================
+   SERVICE
+   ============================================================ */
+.service_wrapper{
+  position: relative;
+}
+.service_bg_image{
+  width: 100%;
+  height: auto;
+  position: absolute;
+  /* top:0とleft:0はデフォルトでそうなるので書かなくてもOK */
+  z-index: 0;   /* ← 追加 */
+}
+.service .section-inner{
+  width: 100%;
+  max-width: 1280px;
+  margin:0 auto;
+  padding:0 20px;
+  position: relative;   /* ← 追加 */
+  z-index: 1;           /* ← 追加 */
+}
+
+   /* 親要素で中央に寄せる */
+.service .section-desc-wrap {
+  text-align: center;
+}
+
+/* テキスト自体は左揃え */
+.section-desc {
+  display: inline-block;
+  text-align: left;
+}
+
+.service__list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  justify-content: center;
+}
+
+/* カード全体 */
+.service__item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  max-width: 960px;
+  max-height: 340px;
+  border-radius: 40px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: visible;
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+a.service__item:hover {
+  box-shadow: 0 4px 20px rgba(242, 105, 92, 0.25);
+}
+/* 奇数カード：左寄せ */
+.service__item:nth-child(odd) {
+  margin-right: 80px;
+}
+
+/* 偶数カード：右寄せ */
+.service__item:nth-child(even) {
+  margin-left: 400px;
+}
+
+/* 画像（左） */
+.service__img-wrap {
+  flex-shrink: 0;
+  width: 445px;
+  height: 340px;
+  border-radius: 40px 10px 10px 40px;
+  overflow: hidden;
+  margin: 0; 
+}
+
+/* 画像右パターン（reverseのとき） */
+.service__item--reverse .service__img-wrap {
+  margin: 0;
+  order: 2;
+  width: 445px;       /* ← カード1・3と同じ固定幅 */
+  height: 340px;
+  border-radius: 10px 40px 40px 10px;
+  /* width: auto; ← 削除 */
+  /* flex: 1;     ← 削除 */
+}
+
+.service__item--reverse .service__body {
+  order: 1;
+}
+
+.service__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* テキストエリア */
+.service__body {
+  position: relative;
+  width: 515px;      /* ← flex:1をやめて固定幅に */
+  flex-shrink: 0;    /* ← 縮まないようにする */
+  min-height: 340px;
+}
+/* 番号 */
+.service__heading {
+  position: absolute;
+  top: 23px;                 /* ← Figmaの上余白 */
+  left: 35px;                /* ← Figmaの左余白 */
+  display: flex;
+  align-items: baseline;
+  gap: 11px;                 /* ← numとh3の間隔 */
+}
+
+.service__num {
+  font-family: var(--font-en);
+  font-size: 80px;           /* ← Figmaの値 */
+  font-weight: bold;
+  color: var(--color-text);
+  line-height: 1;
+}
+
+.service__body h3 {
+  font-size: 30px;           /* ← Figmaの値 */
+  font-weight: bold;
+  line-height: 1.4;
+  color: var(--color-text);
+}
+
+/* 説明文 */
+.service__body p {
+  position: absolute;
+  top: 203px;                /* ← Figmaの上余白 */
+  left: 37px;                /* ← Figmaの左余白 */
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.8;
+  width: 450px;
+  color: var(--color-text);
+  margin-bottom: 0;          /* ← 以前のmargin-bottomを削除 */
+}
+
+/* ボタン */
+.service__btn-wrap {
+  position: absolute;
+  bottom: 24px;
+  right: 37px;
+}
+
+.service__btn-wrap img {
+  width: 150px;
+  height: 44px;
+}
+.btn--more {
+  color: #4b4b4b;
+  display: inline-flex;  /* ← inlineからinline-flexに変更 */
+  align-items: center;   /* ← 画像とテキストを縦中央揃え */
+  gap: 15px;              /* ← テキストと画像の間隔 */
+  border-radius: 30px;
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 60px;
+}
+
+.btn--more img {
+  width: 24px;   /* ← 矢印画像のサイズ調整 */
+  height: 24px;
+  display: inline; /* ← blockを解除 */
+}
+
+
+.service__btn-wrap .btn--more:hover {
+  background: var(--color-primary);
+  color: #fff;
+}
+/* ============================================================
+   MEMBER
+   ============================================================ */
+/* 親要素で中央に寄せる */
+.member .section-desc-wrap {
+  text-align: center;
+}
+
+/* テキスト自体は左揃え */
+.section-desc {
+  display: inline-block;
+  text-align: left;
+}
+
+
+.member__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);  /* 2列 */
+  gap: 28px 111px;
+}
+
+.member__card {
+  position: relative;
+}
+
+/* 顔写真と説明画像を重ねるための親要素 */
+.member__img-wrap {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+/* 顔写真 */
+.member__photo {
+  max-width: 427px;
+  max-height: 427px;
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  display: block;
+}
+
+/* 説明画像（右下に重ねる） */
+.member__desc {
+  position: absolute;
+  bottom: 0;   /* ← 写真の下端からはみ出さない */
+  right: -60px;    /* ← 写真の右端からはみ出す */
+  width: auto;    /* ← 説明画像のサイズ調整 */
+  height: 213px;
+}
+
+/* ============================================================
+   BENEFIT
+   ============================================================ */
+/* 親要素で中央に寄せる */
+.benefit .section-desc-wrap {
+  text-align: center;
+}
+
+/* テキスト自体は左揃え */
+.section-desc {
+  display: inline-block;
+  text-align: left;
+}
+
+
+.benefit .section-title{
+  margin-bottom: 0;
+}
+.benefit__subtitle {
+  text-align: center;
+  font-size: 30px;
+  color: var(--color-text-sub);
+  letter-spacing: 0;
+  margin-bottom: 40px;
+}
+.benefit__highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.benefit__item {
+  text-align: center;
+}
+.benefit__item img {
+  width: 410px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: var(--color-bg);
+  margin-bottom: 30px;
+}
+.benefit__item p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+/* アイコンカード全体 */
+.benefit__icons {
+  display: flex;
+  justify-content: center;
+  width: 1280px;
+  height: 150px;
+  gap: 85px;
+  flex-wrap: wrap;
+  padding: 32px;
+  background: #FFE8D4;
+  border-radius: 16px;
+  overflow: visible;
+  position: relative;
+  margin-top: 40px;    
+  margin-bottom: 30px; 
+}
+
+.benefit__icon-item {
+  text-align: center;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+}
+
+.benefit__icon-item img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+}
+
+.benefit__icon-item .icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 8px;
+}
+.benefit__icon-item p {
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--color-text);
+}
+
+/* ============================================================
+   RECRUITMENT
+   ============================================================ */
+/* 親要素で中央に寄せる */
+.recruitment .section-desc-wrap {
+  text-align: center;
+}
+
+/* テキスト自体は左揃え */
+.section-desc {
+  display: inline-block;
+  text-align: left;
+}
+
+
+.recruitment__grid {
+ display: grid;
+  /* ↓各カード幅(画像250px)に合わせて列幅を固定し、余白が広がりすぎないようにする */
+  grid-template-columns: repeat(3, 250px);
+  grid-template-rows: repeat(2, auto);   /* 2行 */
+  gap: 40px 48px;
+  justify-content: center;
+  justify-items: center; /* カード内は中央揃え */
+  padding: 0 48px; /* 外側余白も同じ基準で確保 */
+}
+.recruitment__item {
+  text-align: center;
+}
+.recruitment__item img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.1);
+  margin-bottom: 10px;
+}
+.recruitment__item p {
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+
+/* ============================================================
+   QUESTION
+   ============================================================ */
+.question_wrapper{
+  text-align: center;
+}
+.question_bg { 
+  position: absolute;
+  width: 100%;
+  height: auto;
+  padding-right: 80px; 
+}
+.question .section-inner {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative; /* absolute要素の後ろにいってしまうので明示的にrelativeをつける */
+  width: 100%;
+  max-width: 1280px;
+}
+.question .section-cta {
+  margin-top: 50px;
+}
+
+/* ============================================================
+   ENTRY
+   ============================================================ */
+.entry {
+  background: #fff;
+  position: relative; 
+  overflow: hidden;   
+}
+.entry .highlight{
+ background-color: var(--color-bg-accent);
+ width: 80px;
+ height: 692px;
+}
+.entry .section-inner {
+  text-align: center;
+  position: relative;
+  z-index: 1; /* ← ピンク帯の上にコンテンツを表示 */
+}
+
+/* 左のピンク帯 */
+.entry::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 100%;
+  background-color: var(--color-bg-accent);
+}
+
+/* 右のピンク帯 */
+.entry::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 80px;
+  height: 100%;
+  background-color: var(--color-bg-accent);
+}
+.entry__title {
+  margin-bottom: 22px;
+}
+.entry__text {
+  margin: 0 auto 40px;
+  font-size: 16px;
+  line-height: 300%;
+  color: var(--color-text);
+  display: block;
+  text-align: center;     /* ← 文字は中央揃え */
+}
+
+/* 親要素で中央に寄せる */
+.recruitment .entry_text-wrap {
+  text-align: center;
+}
+
+.entry__btns {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.hero__btns .btn--primary,
+.hero__btns .btn--outline,
+.entry__btns .btn--primary,
+.entry__btns .btn--outline {
+  width: 280px;
+  text-align: center;
+  justify-content: center;
+  padding: 20px 0;
+}
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer {
+  width: 100%;
+}
+
+/* オレンジ背景エリア */
+.footer-main {
+  background: #F2AA6B;
+  padding: 48px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* ロゴ＋ボタン横並び */
+.footer-main__inner {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.footer-logo {
+  width: 279px;
+  height: 33px;
+}
+
+/* ENTRYボタン・MY PAGEボタン */
+.footer-btns {
+  display: flex;
+  gap: 42px;
+}
+
+.footer-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 32px;
+  border: 1.5px solid var(--color-text);
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-btn:hover {
+  background: var(--color-text);
+  color: #fff;
+}
+
+/* ナビリンク */
+.footer-nav {
+  display: flex;
+  align-items: center;
+  gap: 46px;
+}
+
+.footer-nav span {
+  color: var(--color-text);
+  font-size: 11px;
+}
+
+.footer-nav a {
+  font-size: 13px;
+  color: var(--color-text);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer-nav a:hover {
+  opacity: 0.6;
+}
+
+/* コピーライトエリア（白背景） */
+.footer-copy-wrap {
+  background: #fff;
+  padding: 20px 80px;
+}
+
+.footer-copy {
+  font-size: 11px;
+  color: var(--color-text);
+}
+
+/* ============================================================
+   スクロールアニメーション
+   ============================================================ */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ============================================================
+   レスポンシブ（SP: 768px以下）
+   ============================================================ */
+@media (max-width: 768px) {
+
+  /* ---- 共通 ---- */
+  .section-inner { padding: 40px 20px; }
+  .section-title { font-size: 40px; margin-bottom: 16px; }
+  .section-desc  { font-size: 14px; margin-bottom: 32px; }
+
+  /* ---- HERO ---- */
+  .hero__content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0 24px;
+    gap: 24px;
+  }
+  .hero__catch { font-size: 48px; }
+  .hero__btns {
+    position: static;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+  .btn--primary,
+  .btn--outline { font-size: 14px; padding: 10px 24px; }
+
+  /* ---- ABOUT US ---- */
+  .about .about__grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .about__text p { width: 100%; font-size: 14px; }
+  .about__img img { width: 100%; height: auto; }
+  .about .btn--text { font-size: 16px; height: 44px; }
+
+  /* ---- SERVICE ---- */
+  .service__list { gap: 24px; }
+  .service__item {
+    flex-direction: column;
+    max-width: 100%;
+    max-height: none;
+    border-radius: 20px;
+  }
+  .service__item:nth-child(odd)  { margin-right: 0; }
+  .service__item:nth-child(even) { margin-left: 0; }
+  .service__item--reverse { flex-direction: column; }
+  .service__img-wrap {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px 20px 0 0;
+  }
+  .service__item--reverse .service__img-wrap {
+    width: 100%;
+    height: 200px;
+    border-radius: 20px 20px 0 0;
+    order: 0;
+  }
+  .service__item--reverse .service__body { order: 1; }
+  .service__body {
+    width: 100%;
+    min-height: auto;
+    padding: 20px;
+  }
+  .service__heading { position: static; }
+  .service__num { font-size: 48px; }
+  .service__body h3 { font-size: 20px; }
+  .service__body p {
+    position: static;
+    width: 100%;
+    font-size: 14px;
+    margin-top: 12px;
+  }
+  .service__btn-wrap {
+    position: static;
+    margin-top: 16px;
+    text-align: right;
+  }
+
+  /* ---- MEMBER ---- */
+  .member__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  /* ---- BENEFIT ---- */
+  .benefit__highlights { grid-template-columns: 1fr; gap: 16px; }
+  .benefit__item img { width: 100%; height: 200px; }
+  .benefit__icons {
+    width: 100%;
+    height: auto;
+    gap: 20px;
+    padding: 24px;
+  }
+
+  /* ---- RECRUITMENT ---- */
+  .recruitment__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 0;
+  }
+  .recruitment__item img { width: 100%; height: 160px; }
+
+  /* ---- ENTRY ---- */
+  .entry__text { font-size: 14px; line-height: 200%; }
+  .entry__btns { flex-direction: column; align-items: center; }
+
+  /* ---- FOOTER ---- */
+  .footer-main { padding: 32px 24px; }
+  .footer-main__inner { flex-direction: column; align-items: flex-start; gap: 24px; }
+  .footer-nav { flex-wrap: wrap; gap: 12px; }
+}
